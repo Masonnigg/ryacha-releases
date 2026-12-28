@@ -1,30 +1,30 @@
 {
-  "version": "1.0.22",
-  "notes": "Transcrire comprend maintenant le Darija : choisis « Darija » dans Langue, puis Installer (1,7 Go à télécharger une seule fois, tout reste sur ton Mac). Les mots en français restent en français, et l'arabe se lit de droite à gauche. Le français et l'anglais ne changent pas.",
-  "date": "2026-12-24T11:02:49.107Z",
+  "version": "1.0.23",
+  "notes": "RYACHA 1.0.23",
+  "date": "2026-12-28T13:56:11.831Z",
   "assets": {
     "arm64": {
-      "url": "https://github.com/Masonnigg/ryacha-releases/releases/download/v1.0.22/RYACHA-1.0.22-arm64.zip",
-      "sha256": "d7b59d1b74f88cf31036fbbcf4ed977a7b0938ce29f7ac98fa9073a4f02463aa",
-      "size": 164437393,
+      "url": "https://github.com/Masonnigg/ryacha-releases/releases/download/v1.0.23/RYACHA-1.0.23-arm64.zip",
+      "sha256": "87fd43fb12ecb5de95a947d64f38b0bd9c3e93b890d13f4c7cdd54aca7267d06",
+      "size": 164438416,
       "patch": {
-        "url": "https://github.com/Masonnigg/ryacha-releases/releases/download/v1.0.22/RYACHA-1.0.22-arm64.patch.zip",
-        "sha256": "fcfc213d02f573026de0f4d77807545b5351fc13947de865df460ccfdad1defd",
-        "size": 1538196,
+        "url": "https://github.com/Masonnigg/ryacha-releases/releases/download/v1.0.23/RYACHA-1.0.23-arm64.patch.zip",
+        "sha256": "7506cd32bc37f751ae934e19d1fca55470f3d13b5b02f4e74aaf5e8280844589",
+        "size": 1539220,
         "base": "4d8f3dd03a019651b3ac759c2580b1aff755dc95a7a1002c1ba871e808bcece8",
-        "full": "167addf9a291b46a35881583d4cac25f42c9c556c165915ad3385b42d1f191e5"
+        "full": "cea4a343d101c202c27517dc85935503c87fa910e246b18d46baab82e8aa4c0d"
       }
     },
     "x64": {
-      "url": "https://github.com/Masonnigg/ryacha-releases/releases/download/v1.0.22/RYACHA-1.0.22-x64.zip",
-      "sha256": "d5057bb4d3018f4cf23feda128791f19b1891beaa96eb9adad821351958567fe",
-      "size": 162202099,
+      "url": "https://github.com/Masonnigg/ryacha-releases/releases/download/v1.0.23/RYACHA-1.0.23-x64.zip",
+      "sha256": "21cb7d56cee7deb0ce6e7cac11d8cbc88833632171799bdf37a24e56f8d88c2f",
+      "size": 162203109,
       "patch": {
-        "url": "https://github.com/Masonnigg/ryacha-releases/releases/download/v1.0.22/RYACHA-1.0.22-x64.patch.zip",
-        "sha256": "3d74f2e81d6f038f88cabdd8319da8a7ab91382ace09fc3702e047a6edd9f34c",
-        "size": 1568573,
+        "url": "https://github.com/Masonnigg/ryacha-releases/releases/download/v1.0.23/RYACHA-1.0.23-x64.patch.zip",
+        "sha256": "33101642c3c0021d20e1cfaea20d7324df75e0c6300b862f6aad83fee6f2bc88",
+        "size": 1569584,
         "base": "78c86b16451202fce7478d7f921cb531e0d493f53836e145d464e1002dcfc0db",
-        "full": "c720758d204ed40cc3a5d8564ef565ff16ad96b32e253c73af17784797c72200"
+        "full": "554f2da73a31e4d0ae89fd8edbfc33e32a28c4bd510b4f87f270802cf3219749"
       }
     }
   }
