@@ -1,6 +1,6 @@
 {
   "version": "1.0.23",
-  "notes": "RYACHA 1.0.23",
+  "notes": "",
   "date": "2026-12-28T13:56:11.831Z",
   "assets": {
     "arm64": {
@@ -27,5 +27,6 @@
         "full": "554f2da73a31e4d0ae89fd8edbfc33e32a28c4bd510b4f87f270802cf3219749"
       }
     }
-  }
+  },
+  "block": true
 }
